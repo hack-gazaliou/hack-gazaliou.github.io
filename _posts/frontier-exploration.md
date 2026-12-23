@@ -2,7 +2,7 @@
 title: "Autonomous Exploration : Frontier-based mapping with a real robot"
 excerpt: "A differential-drive robot with a 2D LiDAR that explores and maps an unknown environment on its own, using ROS 2."
 categories:
-  - personal
+  - academic
   - projects
 tags:
   - robotics
@@ -32,7 +32,7 @@ header:
 
 <div class="reveal" markdown="1">
 
-The goal of this project was simple to state: put a robot in an unknown environment and let it build the map by itself. Our robot (Jerro) is a differential-drive robot equipped with a 2D LiDAR.
+The goal of this project was simple to state: put a robot in an unknown environment and let it build the map by itself. Our robot is a differential-drive robot equipped with a 2D LiDAR.
 
 I did this project with [Merwan Mati](LINKEDIN_URL) as the final project of the GPA778 course at ÉTS Montréal.
 
