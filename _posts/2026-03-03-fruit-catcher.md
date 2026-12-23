@@ -27,7 +27,12 @@ header:
     transform: translateY(0);
   }
 </style>
-
+<video autoplay loop muted playsinline controls
+       poster="/assets/images/environnement.png"
+       style="width: 100%; border-radius: 5px; margin-bottom: 20px;">
+  <source src="/assets/videos/fruit-catcher.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
 <div class="reveal" markdown="1">
 
 The objective of this project was to train an agent to play a simple game (catching fruits while dodging bombs). This also provided an opportunity to conduct a brief comparative study of two basic RL algorithms: Vanilla Policy Gradient and Deep Q-Network.
