@@ -30,7 +30,8 @@ defaults:
 author:
   name: "Hack GAZALIOU" 
   avatar: "/assets/images/profile2.jpg"
-  bio: "Third-year mechatronics student interested in control systems, computer vision and machine learning."
+  bio: "Fourth-year mechatronics student at INSA Strasbourg (Fall 2026 exchange at ÉTS Montreal). Interested in control systems, mobile robotics, SLAM, GNC, and aerospace.
+"
   location: "Ile de France/Strasbourg, France"
   links:
     - label: "LinkedIn"
