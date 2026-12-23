@@ -60,7 +60,7 @@ In simulation, the controller still recovers from an initial error of **45°**, 
 
 The graphs below use an initial error of **15°**, which is the zone where a future swing-up phase should hand over to the LQR.
 
-![q1, q2 and their derivatives for a 15 degree initial error](/assets/images/pendulum-response-15deg.png)
+![q1, q2 and their derivatives for a 15 degree initial error](/assets/images/pendulum-15.png)
 
 The pendulum is back upright in about **0.2 s**, with an overshoot of about 3°. The arm moves up to about 33° to catch it, then returns to its starting position in about 3.5 s.
 
