@@ -42,7 +42,8 @@ I derived the dynamics by hand with the Lagrangian method. Before designing any 
   <iframe src="https://www.youtube.com/embed/G4h2TY9p5c0" title="Furuta pendulum dynamics simulation"
           style="width: 100%; height: 100%; border: 0;" allowfullscreen></iframe>
 </div>
-
+<iframe src="/assets/docs/furuta-pendulum-equations.pdf" width="100%" height="800px" style="border: 1px solid #ccc; border-radius: 5px; margin-top: 20px;">
+</iframe>
 [Read the full equations (PDF)](/assets/docs/furuta-pendulum-equations.pdf){: .btn .btn--primary target="_blank"}
 
 </div>
