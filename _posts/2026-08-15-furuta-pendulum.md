@@ -56,15 +56,17 @@ The model is linearized around the upright position, the LQR gain is computed fr
 
 ![Closed-loop Simulink model](/assets/images/pendulum-simulink.png)
 
-In simulation, the pendulum returns to equilibrium even with an initial error of **45°**, far outside the zone where the linearization is valid.
+In simulation, the controller still recovers from an initial error of **45°**, far outside the zone where the linearization is valid. The larger the error, the more effort the motor has to provide, so what works on the real system will depend on the motor I choose.
 
-![q1, q2 and their derivatives for a 45 degree initial error](/assets/images/pendulum-response-45deg.png)
+The graphs below use an initial error of **15°**, which is the zone where a future swing-up phase should hand over to the LQR.
 
-Of course, the larger the initial error, the more effort the motor has to provide. What works on the real system will depend on the motor I choose.
+![q1, q2 and their derivatives for a 15 degree initial error](/assets/images/pendulum-response-15deg.png)
+
+The pendulum is back upright in about **0.2 s**, with an overshoot of about 3°. The arm moves up to about 33° to catch it, then returns to its starting position in about 3.5 s.
 
 ## Step 3: sizing the motor
 
-The same simulation helps me size the BLDC motor for the physical version. Using estimated inertias, I plot the operating points the motor has to reach.
+The same simulation helps me size the BLDC motor for the physical version. Using estimated inertias, I plot the operating points the motor has to reach, again for a 15° initial error.
 
 ![Motor operating points](/assets/images/pendulum-motor-points.png)
 
