@@ -1,5 +1,5 @@
 ---
-title: "Fruit Catcher : A investigation in RL discret control"
+title: "Fruit Catcher : An investigation in RL discrete control"
 excerpt: "Full comparative study of DQN and VPG algorithms applied to a game environment."
 categories:
   - personal
