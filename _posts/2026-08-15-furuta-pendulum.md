@@ -54,7 +54,7 @@ I derived the dynamics by hand with the Lagrangian method. Before designing any 
 
 The model is linearized around the upright position, the LQR gain is computed from it, and the closed loop is simulated in Simulink.
 
-![Closed-loop Simulink model](/assets/images/pendulum-simulink.png)
+![Closed-loop Simulink model](/assets/images/pendulum-simulink2.png)
 
 In simulation, the controller still recovers from an initial error of **45°**, far outside the zone where the linearization is valid. The larger the error, the more effort the motor has to provide, so what works on the real system will depend on the motor I choose.
 
