@@ -34,7 +34,7 @@ header:
 
 The goal of this project was simple to state: put a robot in an unknown environment and let it build the map by itself. Our robot is a differential-drive robot equipped with a 2D LiDAR.
 
-I did this project with [Merwan Mati]((https://www.linkedin.com/in/merwanmati/)) as the final project of the GPA778 course at ÉTS Montréal.
+I did this project with [Merwan Mati](https://www.linkedin.com/in/merwanmati/) as the final project of the GPA778 course at ÉTS Montréal.
 
 ## The idea: go where the map ends
 
