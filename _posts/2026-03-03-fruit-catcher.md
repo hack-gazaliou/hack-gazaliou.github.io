@@ -1,6 +1,6 @@
 ---
-title: "Fruit Catcher : An investigation in RL discrete control"
-excerpt: "Full comparative study of DQN and VPG algorithms applied to a game environment."
+title: "Fruit Catcher : An investigation in Discrete RL Control"
+excerpt: "Comparative study of DQN and VPG algorithms applied to a game environment."
 categories:
   - personal
   - projects
@@ -27,12 +27,7 @@ header:
     transform: translateY(0);
   }
 </style>
-<video autoplay loop muted playsinline controls
-       poster="/assets/images/environnement.png"
-       style="width: 100%; border-radius: 5px; margin-bottom: 20px;">
-  <source src="/assets/videos/fruit-catcher.mp4" type="video/mp4">
-  Your browser does not support the video tag.
-</video>
+{% include video id="F7JW8UDi7RE" provider="youtube" %}
 <div class="reveal" markdown="1">
 
 The objective of this project was to train an agent to play a simple game (catching fruits while dodging bombs). This also provided an opportunity to conduct a brief comparative study of two basic RL algorithms: Vanilla Policy Gradient and Deep Q-Network.
