@@ -34,8 +34,7 @@ header:
 
 <div class="reveal" markdown="1">
 
-This was the final project of the GPA771 course (applied mechatronics) at ÉTS Montréal, done with [Abderrahim Kharraze](LINKEDIN_URL_1) and [Paul Kitenge Bampole](LINKEDIN_URL_2).
-
+This was the final project of the GPA771 course (applied mechatronics) at ÉTS Montréal.
 ## The mission
 
 On a small road circuit, the robot had to, on its own:
